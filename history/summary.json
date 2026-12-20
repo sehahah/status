@@ -4,17 +4,17 @@
     "url": "https://test.hometraveler.org",
     "icon": "https://icons.duckduckgo.com/ip3/test.hometraveler.org.ico",
     "slug": "home-nas",
-    "status": "up",
-    "uptime": "90.82%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "90.85%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "90.82%",
-    "time": 644,
-    "timeDay": 680,
-    "timeWeek": 764,
-    "timeMonth": 712,
-    "timeYear": 644,
+    "uptimeYear": "90.85%",
+    "time": 638,
+    "timeDay": 356,
+    "timeWeek": 665,
+    "timeMonth": 690,
+    "timeYear": 638,
     "dailyMinutesDown": {
       "2026-09-22": 1095,
       "2026-09-21": 1440,
@@ -27,7 +27,8 @@
       "2026-09-27": 1183,
       "2026-09-28": 791,
       "2026-10-16": 60,
-      "2026-11-07": 277
+      "2026-11-07": 277,
+      "2026-12-20": 1
     }
   },
   {
@@ -35,20 +36,21 @@
     "url": "https://photos.hometraveler.org",
     "icon": "https://icons.duckduckgo.com/ip3/photos.hometraveler.org.ico",
     "slug": "immich",
-    "status": "up",
+    "status": "down",
     "uptime": "99.71%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.71%",
-    "time": 694,
-    "timeDay": 685,
-    "timeWeek": 730,
-    "timeMonth": 678,
-    "timeYear": 694,
+    "time": 686,
+    "timeDay": 358,
+    "timeWeek": 636,
+    "timeMonth": 657,
+    "timeYear": 686,
     "dailyMinutesDown": {
       "2026-10-16": 60,
-      "2026-11-07": 277
+      "2026-11-07": 277,
+      "2026-12-20": 1
     }
   },
   {
@@ -56,20 +58,21 @@
     "url": "https://music.hometraveler.org",
     "icon": "https://raw.githubusercontent.com/sehahah/status/master/assets/navidrome.svg",
     "slug": "navidrome",
-    "status": "up",
+    "status": "down",
     "uptime": "99.65%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.65%",
-    "time": 1216,
-    "timeDay": 1338,
-    "timeWeek": 1258,
-    "timeMonth": 1226,
-    "timeYear": 1216,
+    "time": 1201,
+    "timeDay": 687,
+    "timeWeek": 1130,
+    "timeMonth": 1188,
+    "timeYear": 1201,
     "dailyMinutesDown": {
       "2026-10-16": 60,
-      "2026-11-07": 277
+      "2026-11-07": 277,
+      "2026-12-20": 0
     }
   },
   {
@@ -77,19 +80,20 @@
     "url": "https://cloud.hometraveler.org",
     "icon": "https://raw.githubusercontent.com/sehahah/status/master/assets/opencloud.svg",
     "slug": "open-cloud",
-    "status": "up",
+    "status": "down",
     "uptime": "99.70%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.70%",
-    "time": 694,
-    "timeDay": 737,
-    "timeWeek": 761,
-    "timeMonth": 698,
-    "timeYear": 694,
+    "time": 685,
+    "timeDay": 388,
+    "timeWeek": 668,
+    "timeMonth": 677,
+    "timeYear": 685,
     "dailyMinutesDown": {
-      "2026-11-07": 277
+      "2026-11-07": 277,
+      "2026-12-20": 0
     }
   }
 ]
